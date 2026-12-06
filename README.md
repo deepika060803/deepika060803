@@ -85,3 +85,49 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,55:1e3a8a,100:090d16&height=110&section=footer&animation=twinkling" width="100%" alt="Footer Wave Banner" />
 
 </div>
+
+<div align="center">
+
+<!-- Widescreen Dark Header -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:0f172a,100:083344&height=165&section=header&text=DEEPIKA%20G.&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=PYTHON%20%E2%80%A2%20GEN%20AI%20%E2%80%A2%20SQL%20%E2%80%A2%20HTML%20%E2%80%A2%20CSS%20%E2%80%A2%20JS%20%E2%80%A2%20REACT%20%E2%80%A2%20DJANGO&descAlignY=63&descSize=13&descColor=38bdf8" width="100%" alt="Deepika G. Header" />
+
+<br/>
+
+<!-- Animated Terminal Typing Line -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=850&color=22D3EE&center=true&vCenter=true&repeat=true&width=760&lines=%24+python+manage.py+runserver+--gen-ai+enabled;%24+building+full-stack+apps+with+React+%26+Django;%24+querying+SQL+%26+shipping+clean+web+interfaces" alt="Terminal Typing Animation" />
+</a>
+
+</div>
+
+<br/>
+
+<!-- Split Profile + Terminal Bio -->
+<table>
+  <tr>
+    <td width="30%" align="center" valign="middle">
+      <img src="./assets/portrait.png" alt="Deepika G." width="165" style="border-radius: 12px;" />
+      <br/><br/>
+      <a href="https://github.com/deepika060803"><img src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      <a href="https://linkedin.com/in/deepikag060803/"><img src="https://img.shields.io/badge/LinkedIn-0284c7?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+      <a href="mailto:deepikagofficial2026@gmail.com"><img src="https://img.shields.io/badge/Email-dc2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    </td>
+    <td width="70%" valign="top">
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Deepika G."
+        self.role = "Full Stack Developer & Gen AI Engineer"
+        self.stack = [
+            "Python", "Gen AI", "SQL",
+            "HTML", "CSS", "JavaScript",
+            "React.js", "Django"
+        ]
+        self.contact = {
+            "email": "deepikagofficial2026@gmail.com",
+            "github": "[https://github.com/deepika060803](https://github.com/deepika060803)",
+        }
+
+    def current_focus(self):
+        return "AI-powered web apps, clean UIs, and structured data"
