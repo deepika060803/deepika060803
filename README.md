@@ -21,6 +21,11 @@
   <img src="https://img.shields.io/badge/Email-deepikagofficial2026%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact" />
 </a>
 
+<br/><br/>
+
+<!-- Uploaded Portrait Image -->
+<img src="./assets/portrait.png" alt="Deepika G." width="180" />
+
 </div>
 
 <br/>
