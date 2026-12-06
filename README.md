@@ -25,7 +25,7 @@
 <br/><br/>
 
 <!-- ANIMATED PORTRAIT -->
-<img src="./assets/deepika_animated_github_avatar_fixed.gif"
+<img src="./assets/deepika_animated_github_avatar_fixed.png"
      width="260"
      alt="Deepika Animated Developer Portrait"/>
 
