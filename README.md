@@ -24,7 +24,7 @@
 <br/><br/>
 
 <!-- Uploaded Portrait Image -->
-<img src="./assets/portrait.png" alt="Deepika G." width="180" />
+<img src="./assetsportrait.png" alt="Deepika G." width="180" />
 
 </div>
 
