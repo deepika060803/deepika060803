@@ -1,68 +1,118 @@
-
 <div align="center">
 
-<!-- ANIMATED FUTURISTIC HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,35:0c4a6e,70:0891b2,100:164e63&text=DEEPIKA%20G.&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20GENERATIVE%20AI&descSize=17&descAlignY=60&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&text=DEEPIKA%20G.&fontSize=62&fontColor=ffffff&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20GENERATIVE%20AI&descSize=17&descAlignY=58&animation=twinkling&color=0:090014,32:3B0764,66:86198F,100:0891B2" width="100%" alt="Deepika G. - Full Stack Developer and Generative AI"/>
 
-<!-- ANIMATED TYPING -->
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Hello+World!+I+am+Deepika+G.;Building+Modern+Full+Stack+Applications;Developing+with+Python+%26+Django;Creating+Interactive+React+Applications;Exploring+Generative+AI+%26+LLMs;Turning+Ideas+Into+Real+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=700&color=67E8F9&center=true&vCenter=true&width=850&lines=%3E+Hello%2C+World!+I%27m+Deepika+G.;%3E+I+build+full-stack+web+experiences.;%3E+Python+%2B+Django+%2B+React.js;%3E+Exploring+Generative+AI+and+LLMs.;%3E+Turning+ideas+into+working+software." alt="Animated typing introduction"/>
 </a>
-
-<br/><br/>
-
-<!-- CONTACT -->
-<a href="https://github.com/deepika060803">
-<img src="https://img.shields.io/badge/GITHUB-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-<a href="https://linkedin.com/in/deepikag060803/">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:deepikagofficial2026@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<!-- ANIMATED PORTRAIT -->
-<img src="./assets/deepika_animated_github_avatar_fixed.png"
-     width="260"
-     alt="Deepika Animated Developer Portrait"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/BUILD-LEARN-CREATE-INNOVATE-0891B2?style=for-the-badge"/>
+<a href="https://github.com/deepika060803"><img src="https://img.shields.io/badge/GITHUB-Profile-111827?style=for-the-badge&logo=github&logoColor=white&labelColor=86198F" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/deepikag060803/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0E7490" alt="LinkedIn"/></a>
+<a href="mailto:deepikagofficial2026@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-111827?style=for-the-badge&logo=gmail&logoColor=white&labelColor=BE185D" alt="Email"/></a>
 
 </div>
 
 ---
 
+<table>
+<tr>
+<td width="62%" valign="middle">
+
+### `01 / DIGITAL IDENTITY`
+
+# Hi, I'm Deepika.
+
+**Full Stack Developer · Generative AI Enthusiast**
+
+I enjoy building useful web applications, creating responsive interfaces, working with structured data, and exploring how Generative AI can improve software experiences.
+
+> **My approach:** Learn deeply. Build practically. Improve continuously.
+
+**Currently focused on**
+- Python and Django backend development
+- React.js and modern frontend interfaces
+- SQL and database-backed applications
+- Generative AI, LLM concepts, and AI-powered workflows
+
+</td>
+<td width="38%" align="center" valign="middle">
+
+<img src="./assets/deepika_animated_github_avatar_fixed.png" width="250" alt="Deepika - profile portrait"/>
+
+<br/>
+
+<sub>DEVELOPER PROFILE / 2026</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:22D3EE,50:EC4899,100:A78BFA" width="100%" alt=""/>
+</div>
+
+## `02 / TECH ARSENAL`
+
 <div align="center">
 
-## ⚡ WHO AM I?
+**LANGUAGES · FRAMEWORKS · TOOLS**
 
-**A developer who loves turning ideas into working applications.**
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,django,mysql,postgres,git,github,vscode,pycharm&perline=7&theme=dark" alt="Technology stack"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/GENERATIVE_AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/LLM_EXPLORATION-DB2777?style=for-the-badge&logo=google&logoColor=white" alt="LLM exploration"/>
+<img src="https://img.shields.io/badge/REST_APIs-0891B2?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
 
 </div>
 
+---
+
+## `03 / BUILD MODE`
+
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="50%" valign="top">
 
-### 👩‍💻 About Me
+### `> BACKEND.exe`
 
-- 🚀 Full Stack Developer
-- 🐍 Python & Django Development
-- ⚛️ React.js & Frontend Development
-- 🧠 Generative AI & LLM Exploration
-- 🗄️ SQL & Database Management
-- 💡 Interested in building practical software solutions
-- 🤝 Open to collaborations and software engineering opportunities
+- Python
+- Django
+- REST API concepts
+- SQL and relational databases
 
 </td>
-<td width="35%" align="center" valign="middle">
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=python,react,django,js,mysql,html,css&perline=3" width="180"/>
+### `> FRONTEND.exe`
+
+- HTML5 and CSS3
+- JavaScript
+- React.js
+- Responsive UI development
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### `> AI_LAB.exe`
+
+- Generative AI fundamentals
+- Large Language Models
+- Prompt design and AI workflows
+
+</td>
+<td width="50%" valign="top">
+
+### `> DEV_WORKFLOW.exe`
+
+- Git and GitHub
+- VS Code and PyCharm
+- Debugging and continuous learning
 
 </td>
 </tr>
@@ -70,125 +120,85 @@
 
 ---
 
-<div align="center">
-
-## 🧬 MY TECHNOLOGY UNIVERSE
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:164e63,100:0891b2&text=TECH%20STACK&fontColor=ffffff&fontSize=20" width="75%"/>
-
-### Programming & Backend
-
-<img src="https://skillicons.dev/icons?i=python,django" />
-
-### Frontend Engineering
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres" />
-
-### Generative AI
-
-<img src="https://img.shields.io/badge/GENERATIVE_AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-0891B2?style=for-the-badge&logo=google&logoColor=white"/>
-
-### Developer Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm" />
-
-</div>
-
----
-
-## 💻 THE DEVELOPER BEHIND THE CODE
+## `04 / DEVELOPER CONSOLE`
 
 ```python
-class Deepika:
+class DeepikaG:
+    name = "Deepika G."
+    role = "Full Stack Developer"
+    stack = ["Python", "Django", "React.js", "SQL"]
+    exploring = ["Generative AI", "LLMs"]
 
-    def __init__(self):
-        self.name = "Deepika G."
-        self.role = "Full Stack Developer"
-        self.languages = ["Python", "JavaScript", "SQL"]
-        self.frameworks = ["Django", "React.js"]
-        self.interests = [
-            "Generative AI",
-            "Full Stack Development",
-            "Building Real World Projects"
-        ]
-
-    def mission(self):
-        return "Build technology that solves real problems"
+    def build(self, idea):
+        return f"Turning {idea} into a useful solution."
 
     def mindset(self):
-        return "Never stop learning"
+        return "Stay curious. Keep building."
 
 
-developer = Deepika()
-
-print(developer.mission())
+developer = DeepikaG()
 print(developer.mindset())
 ```
 
 ---
 
-<div align="center">
-
-## 📊 GITHUB PERFORMANCE CENTER
-
-<!-- GITHUB STATS -->
-<img src="https://github-readme-stats.vercel.app/api?username=deepika060803&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050B18&title_color=22D3EE&icon_color=06B6D4&text_color=E2E8F0" height="180"/>
-
-<!-- LANGUAGE STATISTICS -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepika060803&layout=compact&theme=tokyonight&hide_border=true&bg_color=050B18&title_color=22D3EE&text_color=E2E8F0" height="180"/>
-
-<br/><br/>
-
-<!-- STREAK -->
-<img src="https://streak-stats.demolab.com?user=deepika060803&theme=tokyonight&hide_border=true&background=050B18&ring=22D3EE&fire=06B6D4&currStreakLabel=22D3EE" width="85%"/>
-
-<br/><br/>
-
-<!-- CONTRIBUTION GRAPH -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deepika060803&bg_color=050B18&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
+## `05 / GITHUB TELEMETRY`
 
 <div align="center">
-
-## 🏆 GITHUB ACHIEVEMENTS
-
-<img src="https://github-profile-trophy.vercel.app/?username=deepika060803&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%"/>
-
-<br/><br/>
-
-<!-- VISITOR COUNTER -->
-<img src="https://komarev.com/ghpvc/?username=deepika060803&label=PROFILE%20VISITORS&color=0891B2&style=for-the-badge"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 🌐 LET'S BUILD SOMETHING AMAZING
-
-**Open to Collaborations | Internships | Software Engineering Opportunities**
-
-<a href="mailto:deepikagofficial2026@gmail.com">
-<img src="https://img.shields.io/badge/LET'S_TALK-EMAIL-0891B2?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 
 <a href="https://github.com/deepika060803">
-<img src="https://img.shields.io/badge/EXPLORE-MY_GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=deepika060803&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E879F9&icon_color=22D3EE&text_color=E2E8F0&rank_icon=github" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/deepika060803">
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepika060803&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0" alt="Most used languages"/>
 </a>
 
 <br/><br/>
 
-### ✨ BUILD • LEARN • CREATE • INNOVATE
+<img width="82%" src="https://streak-stats.demolab.com?user=deepika060803&hide_border=true&background=0D1117&stroke=86198F&ring=E879F9&fire=FB7185&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:164e63,50:0891b2,100:020617&animation=twinkling" width="100%"/>
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=deepika060803&bg_color=0D1117&color=E879F9&line=22D3EE&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity"/>
+
+</div>
+
+---
+
+## `06 / CONTRIBUTION SNAKE`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deepika060803/deepika060803/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deepika060803/deepika060803/output/github-snake.svg"/>
+  <img alt="Animated snake moving through my GitHub contribution graph" src="https://raw.githubusercontent.com/deepika060803/deepika060803/output/github-snake.svg" width="100%"/>
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+## `07 / ESTABLISH CONNECTION`
+
+**Have an interesting idea or opportunity? Let's connect.**
+
+<a href="mailto:deepikagofficial2026@gmail.com"><img src="https://img.shields.io/badge/WRITE_TO_ME-deepikagofficial2026%40gmail.com-DB2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Deepika"/></a>
+
+<br/><br/>
+
+<a href="https://github.com/deepika060803">GITHUB</a>
+&nbsp; ◈ &nbsp;
+<a href="https://linkedin.com/in/deepikag060803/">LINKEDIN</a>
+&nbsp; ◈ &nbsp;
+<a href="mailto:deepikagofficial2026@gmail.com">EMAIL</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:0891B2,35:86198F,70:3B0764,100:090014&animation=twinkling" width="100%" alt="Animated neon footer"/>
+
+<sub>DESIGNED & BUILT BY DEEPIKA G. · KEEP BUILDING.</sub>
 
 </div>
